@@ -95,4 +95,4 @@ mini-project/
 
 ## Author
 
-- Maddula Ramgopal
+Chirumamilla Rama Krishna

@@ -81,11 +81,14 @@ export default function Home() {
       <section className="contact">
         <h2>Contact Us</h2>
         <p>
-          <strong>📍 Address:</strong> 13-292 , Rajupeta , MainRoad, Tiruvuru,
+          <strong> Name:</strong> Chirumamilla Rama Krishna
+        </p>
+        <p>
+          <strong>📍 Address:</strong> 13-292 , Adigoppula , MainRoad, Macherla,
           India
         </p>
         <p>
-          <strong>📞 Phone:</strong> +91 98765 43210
+          <strong>📞 Phone:</strong> +91 6281123082
         </p>
         <p>
           <strong>📧 Email:</strong> support@bloodbank.org
